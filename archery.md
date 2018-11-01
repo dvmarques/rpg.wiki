@@ -92,7 +92,7 @@ Characters can purchase additional effects for this Charm at a cost of one exper
 
 ### Phantom Arrow Technique ###
 
-__Cost:__—(1m per attack)  
+__Cost:__ (1m per attack)  
 __Mins:__ Archery 3, Essence 2  
 __Type:__ Permanent  
 __Keywords:__ Obvious  
@@ -100,92 +100,99 @@ __Prerequisite Charms:__ Essence Arrow Attack
 
 The bane of the mortal archer is her dependence on ammunition, but Lawgivers can use this Charm to shape sparkling arrows of Essence. This Charm permits a Lawgiver to make ranged attacks without using ammunition. Each such attack costs one mote of Essence. The Exalt can attack as if using any form of ammunition without Resources cost, such as a broadhead, fowling, frog crotch or target arrow. This Charm permanently enhances the Exalt’s capabilities. Therefore, shaping motes into ammunition is an unrolled reflexive action and not a Charm activation.
 
-Summoning the Loyal Bow
-__Cost:__ 1m
-__Mins:__ Archery 3, Essence 2
-__Type:__ Simple (Speed 3)
-__Keywords:__ Combo-OK, Merged, Mirror (Banished Bow Arsenal)
-__Duration:__ Indefinite
+### Summoning the Loyal Bow ###
+
+__Cost:__ 1m  
+__Mins:__ Archery 3, Essence 2  
+__Type:__ Simple (Speed 3)  
+__Keywords:__ Combo-OK, Merged, Mirror (Banished Bow Arsenal)  
+__Duration:__ Indefinite  
 __Prerequisite Charms:__ Phantom Arrow Technique
 
 The Chosen may set aside their weapons for a time, but a life of peace can never be their fate. The Solar first draws a ranged weapon that he owns and has used to inflict damage in battle. This Charm banishes that weapon to Elsewhere. The Solar can then draw the weapon directly from Elsewhere later, using a miscellaneous action. The Charm ends when he does so. If he cancels the Essence committed to this Charm while the weapon is Elsewhere, the weapon falls to the ground at his side.
 This Charm can banish only objects (including artifacts) deliberately created as ranged weapons.
 Merged: Summoning the Loyal Steel (Melee).
 
-Immaculate Golden Bow
-__Cost:__ 3m, 1wp or 5m, 1wp
-__Mins:__ Archery 4, Essence 3
-__Type:__ Simple
-__Keywords:__ Combo-OK, Holy, Obvious
-__Duration:__ One scene
+### Immaculate Golden Bow ###
+
+__Cost:__ 3m, 1wp or 5m, 1wp  
+__Mins:__ Archery 4, Essence 3  
+__Type:__ Simple  
+__Keywords:__ Combo-OK, Holy, Obvious  
+__Duration:__ One scene  
 __Prerequisite Charms:__ Essence Arrow Attack
 
 The Solar shapes his Essence into a deadly bow. This Charm is identical to Glorious Solar Saber, except that it creates artifact bows (including crossbows, if the Solar is familiar with them).
 
-Inexhaustible Bolts of Solar Fire
-__Cost:__ 8m, 1wp
-__Mins:__ Archery 5, Essence 4
-__Type:__ Simple
-__Keywords:__ Combo-OK, Obvious
-__Duration:__ One scene
+### Inexhaustible Bolts of Solar Fire ###
+
+__Cost:__ 8m, 1wp  
+__Mins:__ Archery 5, Essence 4  
+__Type:__ Simple  
+__Keywords:__ Combo-OK, Obvious  
+__Duration:__ One scene  
 __Prerequisite Charms:__ Phantom Arrow Technique
 
 The Solar’s quiver holds the arrows of the sun. This Charm allows the Solar to shape arrows from ambient Essence at will for the remainder of the scene. Doing so functions as Phantom Arrow Technique but does not cost one mote of Essence per arrow. This Charm can create firedust charges in addition to the normal ammunition options. Ammunition created by this Charm adds one die to its normal damage and never strikes an unintended target. It will stop in midair for an instant before vanishing rather than hurt someone the Solar wishes spared.
 
-Solar Flare Methodology
-__Cost:__ 3m, 1wp or 5m, 1wp
-__Mins:__ Archery 4, Essence 3
-__Type:__ Simple
-__Keywords:__ Combo-OK, Holy, Obvious
-__Duration:__ One scene
+### Solar Flare Methodology ###
+
+__Cost:__ 3m, 1wp or 5m, 1wp  
+__Mins:__ Archery 4, Essence 3  
+__Type:__ Simple  
+__Keywords:__ Combo-OK, Holy, Obvious  
+__Duration:__ One scene  
 __Prerequisite Charms:__ Essence Arrow Attack
 
 The Solar shapes his Essence into a firewand. This Charm is identical to Glorious Solar Saber, except that it creates artifact firewands and similar weapons. Examples include the plasma tongue repeater (see Wonders of the Lost Age, p. 75) or the prayer piece (see Glories of the Most High: The Unconquered Sun, p. 38).
 
-Rain of Feathered Death
-__Cost:__ 3m per duplicate
-__Mins:__ Archery 4, Essence 3
-__Type:__ Supplemental
-__Keywords:__ Combo-OK, Obvious
-__Duration:__ Instant
+### Rain of Feathered Death ###
+
+__Cost:__ 3m per duplicate  
+__Mins:__ Archery 4, Essence 3  
+__Type:__ Supplemental  
+__Keywords:__ Combo-OK, Obvious  
+__Duration:__ Instant  
 __Prerequisite Charms:__ Phantom Arrow Technique
 
 Essence multiplies the force of the Lawgiver’s blow. This Charm creates duplicates of the Exalt’s Archery-based attack, usually meaning that one arrow or firewand charge becomes several in flight.
 The Solar spends three motes per duplicate attack and can create up to (her permanent Essence score) duplicate attacks. Treat the original attack and all duplicates as a single attack when making attack and defense rolls, but if they hit, calculate the damage for each attack separately. All duplicates fade after the attack.
 
-Glories
-Dreams of the First Age
-Lambent Bolt of Annihilation
-__Cost:__ 5m
-__Mins:__ Archery 5, Essence 4
-__Type:__ Supplemental
-__Keywords:__ Combo-OK, Mirror (Howling Shadows of the Void), Obvious
-__Duration:__ Instant
+## Dreams of the First Age ##
+
+### Lambent Bolt of Annihilation ###
+
+__Cost:__ 5m  
+__Mins:__ Archery 5, Essence 4  
+__Type:__ Supplemental  
+__Keywords:__ Combo-OK, Mirror (Howling Shadows of the Void), Obvious  
+__Duration:__ Instant  
 __Prerequisite Charms:__ Essence Arrow Attack
 
 The Lawgiver’s arrow detonates in a searing flare as it hits. If an attack enhanced by this Charm successfully strikes its target, then the target is surrounded by a one-time environmental damage effect with a radius of (Essence x 5) yards, Damage (Essence)L and Trauma (Essence). This damage is doubled against structures. If the Solar is caught within the radius of this effect, she is immune to it. At Essence 5+, if the Solar has Compassion 3+, the explosion produced by this Charm will not harm any characters she does not wish it to. At Archery 6+, the environmental field’s Damage upgrades to (Essence x 2)L.
 A second purchase of this Charm, at Archery 7+, Essence 7+ permits the Lawgiver to activate Lambent Bolt of Annihilation for 10m, expanding its radius to (Essence x 50) yards. This benefit upgrades to (Essence x 100) yards at Archery 8+, Essence 8+.
 New Abyssal Charm: Howling Shadows of the Void (Prerequisites: Splinter of the Void). This Charm is identical to its Solar counterpart save that the Abyssal may not spare allies with her Compassion. Instead, at Essence 5+, the Charm does not destroy any undead the Abyssal has personally animated.
 
-Golden Artillerist Method
-__Cost:__ —
-__Mins:__ Archery 5, Essence 5
-__Type:__ Permanent
-__Keywords:__ Mirror (Uncanny Extermination Instinct), Obvious
-__Duration:__ Permanent
+### Golden Artillerist Method ###
+
+__Cost:__ —  
+__Mins:__ Archery 5, Essence 5  
+__Type:__ Permanent  
+__Keywords:__ Mirror (Uncanny Extermination Instinct), Obvious  
+__Duration:__ Permanent  
 __Prerequisite Charms:__ Phantom Arrow Technique
 
 This Charm acts as a permanent upgrade to Phantom Arrow Technique, allowing the archer to fire any ranged weapon he may lay his hands on, be it a firewand, prayer piece, light implosion bow, or giant steam cannon. Firing a personal-scale weapon which uses exotic ammunition, or ammunition with a Resources cost, demands 3m per shot fired; firing an artillery-scaled weapon with this Charm costs 3m, 1wp per shot. If the effect of Inexhaustible Bolts of Solar Fire is active, such attacks require one mote per shot, or 1m, 1wp per artillery shot.
 New Abyssal Charm: Uncanny Extermination Instinct (Prerequisites: Relic Arrow Method). This Charm is identical to its Solar counterpart, including compatibility with Quiver of Souls.
 
-Boundless Arrow of the Unconquered Sun
-__Cost:__ —(+9m, 1wp)
-__Mins:__ Archery 7, Essence 7
-__Type:__ Permanent
-__Keywords:__ Mirror (Caught in Oblivion’s Eye), Obvious
-__Duration:__ Permanent
+### Boundless Arrow of the Unconquered Sun ###
+
+__Cost:__ —(+9m, 1wp)  
+__Mins:__ Archery 7, Essence 7  
+__Type:__ Permanent  
+__Keywords:__ Mirror (Caught in Oblivion’s Eye), Obvious  
+__Duration:__ Permanent  
 __Prerequisite Charms:__ Archery Essence Flow, Phantom Arrow Technique
 
 Though he flees to Heaven or to Hell, the target cannot escape the Lawgiver’s arrows. Tilting her head back to feel sunlight on her face, the Solar squints and fires one shot toward her Celestial patron. That shot will strike the target as long as the target is under an open sky—be he in Malfeas, the Underworld, the Wyld, Yu-Shan or anywhere else. The archer need not know where her enemy is, but she may attack a given dis.tant target thus only once until she sees him again. This Charm acts as a permanent upgrade to Accuracy Without Distance whose benefits cost +9m, 1wp to activate. It explicitly can’t be used at night or indoors, and won’t hit indoor targets. It works in Yu-Shan only when the Unconquered Sun is ahead in the Games of Divinity and his image is projected across the sky. A second purchase, at Archery 9+, Essence 9+, permits the Charm to attack a target up to five times before the Solar sees him again. A third and final purchase, at Archery 10, Es.sence 10, permits the Lawgiver to use this Charm whenever she stands in sunlight, and to target her enemies so long as they are exposed to any degree of light; thus are the enemies of the greatest of the Chosen forced to dwell in absolute darkness forever. This final mode of attack may only be used once until the Lawgiver sees her target again.
 New Abyssal Charm: Caught in Oblivion’s Eye (Prerequisites: Flawless Archer Discipline). This Charm is similar to its Solar counterpart, save that the archer and his target must both be under the open sky at night. The Essence 10 version of Caught in Oblivion’s Eye permits the Abyssal to strike his target so long as both characters stand in darkness illuminated by light no brighter than that of a moonless night.
-
