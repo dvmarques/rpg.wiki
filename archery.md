@@ -92,7 +92,7 @@ Characters can purchase additional effects for this Charm at a cost of one exper
 
 ### Phantom Arrow Technique ###
 
-__Cost:__ (1m per attack)  
+__Cost:__ - (1m per attack)  
 __Mins:__ Archery 3, Essence 2  
 __Type:__ Permanent  
 __Keywords:__ Obvious  
