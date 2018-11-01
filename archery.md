@@ -4,20 +4,19 @@
 
 ### There is No Wind ###
 
-__Cost:__ 3m or 5m
-__Mins:__ Archery 4, Essence 1
-__Type:__ Supplemental
-__Keywords:__ Combo-OK, Martial, Mirror (Pulse of the Prey)
-__Duration:__ Instant
+__Cost:__ 3m or 5m  
+__Mins:__ Archery 4, Essence 1  
+__Type:__ Supplemental  
+__Keywords:__ Combo-OK, Martial, Mirror (Pulse of the Prey)  
+__Duration:__ Instant  
 __Prerequisite Charms:__ None
-
 
 The Solar’s heart knows the arrow’s path. She spends three motes and fires a single flawless shot, regardless of distance, visibility, weather and other prevailing conditions. This Charm nullifies all penalties, except wound and multiple action penalties, applying to a single Archery-based attack.
 If the Solar has Essence 3 or higher, she can spend two additional motes and this Charm will increase the Range of her weapon to her maximum visibility range.
 This Charm does not negate DVs.
 Martial: Thrown. The Essence 3+ upgrade does not apply to Thrown.
 
-Accuracy Without Distance
+### Accuracy Without Distance ###
 Cost: 4m, 1wp
 Mins: Archery 5, Essence 3
 Type: Supplemental
